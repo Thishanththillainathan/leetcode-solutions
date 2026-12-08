@@ -57,9 +57,9 @@ The average difference of index 0 is: |0 / 1 - 0| = |0 - 0| = 0.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 60 ms (beats 99.40%)  
-**Memory:** 29.5 MB (beats 68.26%)  
-**Submitted:** 2026-12-08T06:55:24.252Z  
+**Runtime:** 67 ms (beats 98.80%)  
+**Memory:** 30.7 MB (beats 40.72%)  
+**Submitted:** 2026-12-08T07:05:56.154Z  
 
 ```py
 class Solution:
